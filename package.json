@@ -4,6 +4,10 @@
   "description": "React hook for component-size",
   "main": "index.js",
   "repository": "https://github.com/rehooks/component-size",
+  "homepage": "https://github.com/rehooks/component-size#readme",
+  "bugs": {
+    "url": "https://github.com/rehooks/component-size/issues"
+  },
   "author": "Fouad Matin <m@fouad.org>",
   "license": "MIT",
   "publishConfig": {
